@@ -29,3 +29,4 @@ class Scenario(BaseModel):
 	cancellation_rate: float = 0.05
 	no_show_rate: float = 0.02
 
+

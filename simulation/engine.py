@@ -108,3 +108,4 @@ def run_simulation(s: Scenario) -> Dict[str, object]:
 	}
 	return {"daily": df, "kpis": kpis}
 
+
